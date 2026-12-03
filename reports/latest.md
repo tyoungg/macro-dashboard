@@ -1,4 +1,4 @@
-# Macro Dashboard - 2026-12-02
+# Macro Dashboard - 2026-12-03
 
 ## Current Regime: PRE-STRESS ⚠️
 
@@ -6,17 +6,17 @@
 
 | Indicator | Value | Signal | Explanation | Data Date | Source |
 |-----------|-------|--------|-------------|-----------|--------|
-| 10Y Treasury Yield | 4.93 | 🟡 Neutral | Rates stable (+20.0bps over 3m) | 2026-11-30 | FRED |
+| 10Y Treasury Yield | 5.06 | 🔴 Bearish | Rates up 31.0bps over 3m, tightening pressure | 2026-12-01 | FRED |
 | 10Y Term Premium | 0.873 | 🔴 Bearish | Elevated term premium (0.87%): investors demanding credibility compensation | 2026-11-27 | NY Fed ACM via FRED |
-| 2s10s Yield Curve | 0.19 | 🟡 Neutral | Curve at 0.19%, mixed or flattening signal | 2026-11-30 | FRED |
+| 2s10s Yield Curve | 0.21 | 🟡 Neutral | Curve at 0.21%, mixed or flattening signal | 2026-12-02 | FRED |
 | Fed Balance Sheet | 6732044.0 | 🔴 Bearish | Fed balance sheet contracting (-$13.6B over 4w) | 2026-11-25 | FRED |
 | Bank Reserves | 2963667.0 | 🟢 Bullish | Bank reserves up $69.9B over 4w, liquidity easing | 2026-11-25 | FRED (WRESBAL) |
 | Treasury Auctions | 2.59 | 🔴 Bearish | Weak demand (Avg of 5): BTC 2.59, Tail 4.3bps | 2026-10-15 | Treasury Fiscal Data |
-| High Yield Credit Spread | 3.6 | 🟡 Neutral | HY spreads at 360 bps, stable | 2026-11-30 | FRED (ICE BofA) |
-| Bank Stress | -4.83 | 🟡 Neutral | Banks performing in-line with S&P 500 (-4.8%) | 2026-12-01 | Yahoo Finance (KRE vs SPY) |
+| High Yield Credit Spread | 3.51 | 🟡 Neutral | HY spreads at 351 bps, stable | 2026-12-01 | FRED (ICE BofA) |
+| Bank Stress | -4.03 | 🟡 Neutral | Banks performing in-line with S&P 500 (-4.0%) | 2026-12-02 | Yahoo Finance (KRE vs SPY) |
 | 30Y Mortgage Rate | 7.21 | 🔴 Bearish | Mortgage rates up 50 bps over 3m, housing headwind | 2026-11-25 | FRED (Freddie Mac) |
-| Equity Breadth | 72.0 | 🟢 Bullish | Broad participation: 72.0% of stocks above 200DMA | 2026-12-01 | S&P 500 (Scraped via Wikipedia/Yahoo) |
-| Gold vs Real Rates | 3641.6 | 🔴 Bearish | Rising real rates (+0.15%) pressuring gold (-7.6%) | 2026-11-30 | Yahoo (Gold) / FRED (TIPS) |
+| Equity Breadth | 71.4 | 🟢 Bullish | Broad participation: 71.4% of stocks above 200DMA | 2026-12-02 | S&P 500 (Scraped via Wikipedia/Yahoo) |
+| Gold vs Real Rates | 3780.3 | 🔴 Bearish | Rising real rates (+0.28%) pressuring gold (-7.2%) | 2026-12-01 | Yahoo (Gold) / FRED (TIPS) |
 
 ![Signal Distribution](../charts/signal_distribution.png)
 
