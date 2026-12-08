@@ -6,17 +6,17 @@
 
 | Indicator | Value | Signal | Explanation | Data Date | Source |
 |-----------|-------|--------|-------------|-----------|--------|
-| 10Y Treasury Yield | 5.01 | 🟡 Neutral | Rates stable (+24.0bps over 3m) | 2026-12-04 | FRED |
+| 10Y Treasury Yield | 5.01 | 🟡 Neutral | Rates stable (+23.0bps over 3m) | 2026-12-07 | FRED |
 | 10Y Term Premium | 0.873 | 🔴 Bearish | Elevated term premium (0.87%): investors demanding credibility compensation | 2026-11-27 | NY Fed ACM via FRED |
-| 2s10s Yield Curve | 0.22 | 🟡 Neutral | Curve at 0.22%, mixed or flattening signal | 2026-12-07 | FRED |
+| 2s10s Yield Curve | 0.18 | 🟡 Neutral | Curve at 0.18%, mixed or flattening signal | 2026-12-08 | FRED |
 | Fed Balance Sheet | 6737773.0 | 🔴 Bearish | Fed balance sheet contracting (-$10.4B over 4w) | 2026-12-02 | FRED |
 | Bank Reserves | 2905422.0 | 🟡 Neutral | Bank reserves stable ($-24.7B over 4w) | 2026-12-02 | FRED (WRESBAL) |
 | Treasury Auctions | 2.59 | 🔴 Bearish | Weak demand (Avg of 5): BTC 2.59, Tail 4.3bps | 2026-10-15 | Treasury Fiscal Data |
-| High Yield Credit Spread | 3.55 | 🟡 Neutral | HY spreads at 355 bps, stable | 2026-12-04 | FRED (ICE BofA) |
-| Bank Stress | -7.05 | 🔴 Bearish | Banks underperforming S&P 500 by 7.1% | 2026-12-07 | Yahoo Finance (KRE vs SPY) |
+| High Yield Credit Spread | 3.63 | 🟡 Neutral | HY spreads at 363 bps, stable | 2026-12-07 | FRED (ICE BofA) |
+| Bank Stress | -6.88 | 🔴 Bearish | Banks underperforming S&P 500 by 6.9% | 2026-12-08 | Yahoo Finance (KRE vs SPY) |
 | 30Y Mortgage Rate | 7.21 | 🔴 Bearish | Mortgage rates up 45 bps over 3m, housing headwind | 2026-12-03 | FRED (Freddie Mac) |
-| Equity Breadth | 66.0 | 🟢 Bullish | Broad participation: 66.0% of stocks above 200DMA | 2026-12-07 | S&P 500 (Scraped via Wikipedia/Yahoo) |
-| Gold vs Real Rates | 3805.6 | 🔴 Bearish | Rising real rates (+0.26%) pressuring gold (-6.6%) | 2026-12-04 | Yahoo (Gold) / FRED (TIPS) |
+| Equity Breadth | 68.0 | 🟢 Bullish | Broad participation: 68.0% of stocks above 200DMA | 2026-12-08 | S&P 500 (Scraped via Wikipedia/Yahoo) |
+| Gold vs Real Rates | 3783.4 | 🔴 Bearish | Rising real rates (+0.29%) pressuring gold (-8.0%) | 2026-12-07 | Yahoo (Gold) / FRED (TIPS) |
 
 ![Signal Distribution](../charts/signal_distribution.png)
 
