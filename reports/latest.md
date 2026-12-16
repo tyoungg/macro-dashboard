@@ -1,22 +1,22 @@
 # Macro Dashboard - 2026-12-16
 
-## Current Regime: PRE-STRESS ⚠️
+## Current Regime: TRANSITION 🟡
 
 ### Indicator Summary
 
 | Indicator | Value | Signal | Explanation | Data Date | Source |
 |-----------|-------|--------|-------------|-----------|--------|
-| 10Y Treasury Yield | 4.88 | 🟡 Neutral | Latest cached value: 4.88% | 2026-12-15 | FRED (Cached: 2026-12-15) |
-| 10Y Term Premium | 0.847 | 🔴 Bearish | Elevated term premium (0.85%): investors demanding credibility compensation | 2026-12-11 | NY Fed ACM via FRED |
-| 2s10s Yield Curve | 0.14 | 🟡 Neutral | Latest cached value: 0.14% | 2026-12-15 | FRED (Cached: 2026-12-15) |
-| Fed Balance Sheet | 6743107.0 | 🔴 Bearish | Fed balance sheet contracting (-$15.8B over 4w) | 2026-12-09 | FRED |
-| Bank Reserves | 2992295.0 | 🟡 Neutral | Latest cached value: $2992.3B | 2026-12-15 | FRED WRESBAL (Cached: 2026-12-15) |
+| 10Y Treasury Yield | 4.86 | 🟡 Neutral | Rates stable (-11.0bps over 3m) | 2026-12-14 | FRED |
+| 10Y Term Premium | 0.847 | 🟡 Neutral | Latest cached value: 0.85% | 2026-12-16 | NY Fed ACM via FRED (Cached: 2026-12-16) |
+| 2s10s Yield Curve | 0.17 | 🟡 Neutral | Curve at 0.17%, mixed or flattening signal | 2026-12-15 | FRED |
+| Fed Balance Sheet | 6743107.0 | 🟡 Neutral | Latest cached value: $6.74T | 2026-12-16 | FRED (Cached: 2026-12-16) |
+| Bank Reserves | 2992295.0 | 🟡 Neutral | Bank reserves stable ($+31.7B over 4w) | 2026-12-09 | FRED (WRESBAL) |
 | Treasury Auctions | 2.59 | 🔴 Bearish | Weak demand (Avg of 5): BTC 2.59, Tail 4.3bps | 2026-10-15 | Treasury Fiscal Data |
-| High Yield Credit Spread | 3.85 | 🔴 Bearish | HY spreads wide (385 bps) or widening rapidly (+51 bps) | 2026-12-14 | FRED (ICE BofA) |
-| Bank Stress | -7.84 | 🟡 Neutral | Banks performing in-line with S&P 500 (+nan%) | 2026-12-15 | Yahoo Finance (KRE vs SPY) |
-| 30Y Mortgage Rate | 7.23 | 🟡 Neutral | Latest cached value: 7.23% | 2026-12-15 | FRED Freddie Mac (Cached: 2026-12-15) |
-| Equity Breadth | 44.0 | 🟡 Neutral | Latest cached participation: 44.0% of stocks above 200DMA | 2026-12-15 | S&P 500 (Cached: 2026-12-15) |
-| Gold vs Real Rates | 3730.0 | 🟡 Neutral | Latest cached value: $3730.00 | 2026-12-15 | Yahoo/FRED (Cached: 2026-12-15) |
+| High Yield Credit Spread | 3.91 | 🟡 Neutral | HY spreads at 391 bps, stable | 2026-12-15 | FRED (ICE BofA) |
+| Bank Stress | -9.71 | 🔴 Bearish | Banks underperforming S&P 500 by 9.7% | 2026-12-16 | Yahoo Finance (KRE vs SPY) |
+| 30Y Mortgage Rate | 7.23 | 🟡 Neutral | Latest cached value: 7.23% | 2026-12-16 | FRED Freddie Mac (Cached: 2026-12-16) |
+| Equity Breadth | 42.0 | 🟡 Neutral | Average participation: 42.0% of stocks above 200DMA | 2026-12-16 | S&P 500 (Scraped via Wikipedia/Yahoo) |
+| Gold vs Real Rates | 3663.8 | 🟡 Neutral | Gold (-5.2%) aligned with real rates (-0.13%) | 2026-12-14 | Yahoo (Gold) / FRED (TIPS) |
 
 ![Signal Distribution](../charts/signal_distribution.png)
 
