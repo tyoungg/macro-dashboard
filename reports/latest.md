@@ -1,4 +1,4 @@
-# Macro Dashboard - 2026-12-23
+# Macro Dashboard - 2026-12-24
 
 ## Current Regime: PRE-STRESS ⚠️
 
@@ -6,17 +6,17 @@
 
 | Indicator | Value | Signal | Explanation | Data Date | Source |
 |-----------|-------|--------|-------------|-----------|--------|
-| 10Y Treasury Yield | 5.02 | 🟡 Neutral | Rates stable (+6.0bps over 3m) | 2026-12-21 | FRED |
+| 10Y Treasury Yield | 5.02 | 🟡 Neutral | Rates stable (+6.0bps over 3m) | 2026-12-22 | FRED |
 | 10Y Term Premium | 0.878 | 🔴 Bearish | Elevated term premium (0.88%): investors demanding credibility compensation | 2026-12-18 | NY Fed ACM via FRED |
-| 2s10s Yield Curve | 0.17 | 🟡 Neutral | Curve at 0.17%, mixed or flattening signal | 2026-12-22 | FRED |
+| 2s10s Yield Curve | 0.17 | 🟡 Neutral | Curve at 0.17%, mixed or flattening signal | 2026-12-23 | FRED |
 | Fed Balance Sheet | 6749679.0 | 🟢 Bullish | Fed balance sheet expanding (+$8.2B over 4w) | 2026-12-16 | FRED |
 | Bank Reserves | 2995713.0 | 🟡 Neutral | Bank reserves stable ($+16.1B over 4w) | 2026-12-16 | FRED (WRESBAL) |
 | Treasury Auctions | 2.59 | 🔴 Bearish | Weak demand (Avg of 5): BTC 2.59, Tail 4.3bps | 2026-10-15 | Treasury Fiscal Data |
-| High Yield Credit Spread | 3.58 | 🟡 Neutral | HY spreads at 358 bps, stable | 2026-12-22 | FRED (ICE BofA) |
-| Bank Stress | -13.51 | 🔴 Bearish | Banks underperforming S&P 500 by 13.5% | 2026-12-23 | Yahoo Finance (KRE vs SPY) |
-| 30Y Mortgage Rate | 7.15 | 🟡 Neutral | Mortgage rates stable (+12 bps over 3m) | 2026-12-17 | FRED (Freddie Mac) |
-| Equity Breadth | 64.0 | 🟡 Neutral | Average participation: 64.0% of stocks above 200DMA | 2026-12-23 | S&P 500 (Scraped via Wikipedia/Yahoo) |
-| Gold vs Real Rates | 3616.3 | 🟡 Neutral | Gold (+1.5%) aligned with real rates (+0.10%) | 2026-12-21 | Yahoo (Gold) / FRED (TIPS) |
+| High Yield Credit Spread | 3.55 | 🟡 Neutral | HY spreads at 355 bps, stable | 2026-12-23 | FRED (ICE BofA) |
+| Bank Stress | -14.76 | 🔴 Bearish | Banks underperforming S&P 500 by 14.8% | 2026-12-24 | Yahoo Finance (KRE vs SPY) |
+| 30Y Mortgage Rate | 7.21 | 🟡 Neutral | Mortgage rates stable (-7 bps over 3m) | 2026-12-24 | FRED (Freddie Mac) |
+| Equity Breadth | 68.0 | 🟢 Bullish | Broad participation: 68.0% of stocks above 200DMA | 2026-12-24 | S&P 500 (Scraped via Wikipedia/Yahoo) |
+| Gold vs Real Rates | 3648.6 | 🟡 Neutral | Gold (+3.2%) aligned with real rates (+0.07%) | 2026-12-22 | Yahoo (Gold) / FRED (TIPS) |
 
 ![Signal Distribution](../charts/signal_distribution.png)
 
