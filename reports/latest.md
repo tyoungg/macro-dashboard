@@ -1,4 +1,4 @@
-# Macro Dashboard - 2026-12-24
+# Macro Dashboard - 2026-12-25
 
 ## Current Regime: PRE-STRESS ⚠️
 
@@ -8,15 +8,15 @@
 |-----------|-------|--------|-------------|-----------|--------|
 | 10Y Treasury Yield | 5.02 | 🟡 Neutral | Rates stable (+6.0bps over 3m) | 2026-12-22 | FRED |
 | 10Y Term Premium | 0.878 | 🔴 Bearish | Elevated term premium (0.88%): investors demanding credibility compensation | 2026-12-18 | NY Fed ACM via FRED |
-| 2s10s Yield Curve | 0.17 | 🟡 Neutral | Curve at 0.17%, mixed or flattening signal | 2026-12-23 | FRED |
+| 2s10s Yield Curve | 0.19 | 🟡 Neutral | Curve at 0.19%, mixed or flattening signal | 2026-12-24 | FRED |
 | Fed Balance Sheet | 6749679.0 | 🟢 Bullish | Fed balance sheet expanding (+$8.2B over 4w) | 2026-12-16 | FRED |
 | Bank Reserves | 2995713.0 | 🟡 Neutral | Bank reserves stable ($+16.1B over 4w) | 2026-12-16 | FRED (WRESBAL) |
 | Treasury Auctions | 2.59 | 🔴 Bearish | Weak demand (Avg of 5): BTC 2.59, Tail 4.3bps | 2026-10-15 | Treasury Fiscal Data |
 | High Yield Credit Spread | 3.55 | 🟡 Neutral | HY spreads at 355 bps, stable | 2026-12-23 | FRED (ICE BofA) |
-| Bank Stress | -14.76 | 🔴 Bearish | Banks underperforming S&P 500 by 14.8% | 2026-12-24 | Yahoo Finance (KRE vs SPY) |
+| Bank Stress | -14.81 | 🔴 Bearish | Banks underperforming S&P 500 by 14.8% | 2026-12-24 | Yahoo Finance (KRE vs SPY) |
 | 30Y Mortgage Rate | 7.21 | 🟡 Neutral | Mortgage rates stable (-7 bps over 3m) | 2026-12-24 | FRED (Freddie Mac) |
-| Equity Breadth | 68.0 | 🟢 Bullish | Broad participation: 68.0% of stocks above 200DMA | 2026-12-24 | S&P 500 (Scraped via Wikipedia/Yahoo) |
-| Gold vs Real Rates | 3648.6 | 🟡 Neutral | Gold (+3.2%) aligned with real rates (+0.07%) | 2026-12-22 | Yahoo (Gold) / FRED (TIPS) |
+| Equity Breadth | 66.0 | 🟢 Bullish | Broad participation: 66.0% of stocks above 200DMA | 2026-12-24 | S&P 500 (Scraped via Wikipedia/Yahoo) |
+| Gold vs Real Rates | 3646.7 | 🟡 Neutral | Gold (+3.1%) aligned with real rates (+0.07%) | 2026-12-22 | Yahoo (Gold) / FRED (TIPS) |
 
 ![Signal Distribution](../charts/signal_distribution.png)
 
